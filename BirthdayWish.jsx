@@ -309,7 +309,7 @@ export default function BirthdayWish() {
           position: "relative",
         }}>
           <img
-            src="https://images.unsplash.com/photo-1538370965046-79c0d6907d47?w=500"
+            src="https://picsum.photos/id/237/200/300"
             alt="Celestial cosmos"
             draggable="false"
             style={{
